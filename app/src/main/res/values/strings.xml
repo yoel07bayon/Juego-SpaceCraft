@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">SpaceCraft</string>
+
+    <string name="Btn_jugar">Jugar</string>
+    <string name="Btn_acerca_de">Acerca De</string>
+    <string name="Btn_salir">Salir</string>
+    <string name="Btn_menu">Ir al menú</string>
+
+    <string name="Puntos">Puntos: </string>
+    <string name="TvPuntos"> -- </string>
+    <string name="MaxPuntaje">Puntaje más alto</string>
+    <string name="TvMaxPuntaje"> -- </string>
+
+    <string name="Desarrollador">Desarrollado por : Noe Cabrera Bayona</string>
+    <string name="CorreoSoporte">Soporte: cnoe462@gmail.com</string>
+    <string name="Version">Version: 1.0</string>
+    <string name="BtnCerrar">Cerrar</string>
+</resources>
